@@ -4,14 +4,9 @@
 
 ## Release checklist
 
-The implementation and evaluation scripts are in preparation. This checklist tracks what is available in this repository.
-
-- [x] Publish the [method overview](#overview) and [benchmark results](#results).
 - [ ] Release the ViFlow-KV implementation, including EMDA and VAIE.
+- [ ] Release scripts to reproduce the visual attention and textual carrier analyses in Section 2 (Figures 1–3).
 - [ ] Document the tested environment and installation steps.
-- [ ] Add a single-image inference example with Qwen3-VL-4B-Thinking and a configurable KV budget.
-- [ ] Provide evaluation scripts and configurations for all six benchmarks at 256, 512, 1,024, and 2,048 tokens per KV head.
-- [ ] Share throughput measurement scripts for matched and maximum batch sizes.
 
 ## Overview
 
@@ -87,3 +82,7 @@ For a prompt with 4K visual tokens and 512 text tokens followed by 16K generated
 | ViFlow-KV · maximum batch | 127 | **2,152.3** | **3.74×** |
 
 Both ViFlow-KV runs use 2,048 tokens per KV head. Throughput includes eviction overhead. The FullKV baseline uses its maximum supported batch size (Table 2).
+
+## License
+
+This repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
