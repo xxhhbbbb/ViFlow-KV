@@ -2,7 +2,16 @@
 
 **ViFlow-KV: Visual-Flow Guided KV Eviction For Multimodal Reasoning**
 
-**Code release** · We will release the official implementation and evaluation scripts in this repository.
+## Release checklist
+
+The implementation and evaluation scripts are in preparation. This checklist tracks what is available in this repository.
+
+- [x] Publish the [method overview](#overview) and [benchmark results](#results).
+- [ ] Release the ViFlow-KV implementation, including EMDA and VAIE.
+- [ ] Document the tested environment and installation steps.
+- [ ] Add a single-image inference example with Qwen3-VL-4B-Thinking and a configurable KV budget.
+- [ ] Provide evaluation scripts and configurations for all six benchmarks at 256, 512, 1,024, and 2,048 tokens per KV head.
+- [ ] Share throughput measurement scripts for matched and maximum batch sizes.
 
 ## Overview
 
