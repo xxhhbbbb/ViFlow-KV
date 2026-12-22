@@ -85,6 +85,22 @@ For a prompt with 4K visual tokens and 512 text tokens followed by 16K generated
 
 Both ViFlow-KV runs use 2,048 tokens per KV head. Throughput includes eviction overhead. The FullKV baseline uses its maximum supported batch size (Table 2).
 
+## Citation
+
+If you use ViFlow-KV in your research, please cite our [paper](https://arxiv.org/abs/2612.33367).
+
+```bibtex
+@misc{xu2026viflowkvvisualflowguidedkv,
+  title         = {{ViFlow-KV}: Visual-Flow Guided {KV} Eviction For Multimodal Reasoning},
+  author        = {Hengbo Xu and Shengjie Jin and Yujie Guo and Tiancheng Xing and Zhiwu Lu},
+  year          = {2026},
+  eprint        = {2612.33367},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.33367}
+}
+```
+
 ## License
 
 This repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
