@@ -2,6 +2,8 @@
 
 **ViFlow-KV: Visual-Flow Guided KV Eviction For Multimodal Reasoning**
 
+[![arXiv:2612.33367](https://img.shields.io/badge/arXiv-2612.33367-b31b1b.svg)](https://arxiv.org/pdf/2612.33367)
+
 ## Release checklist
 
 - [ ] Release the ViFlow-KV implementation, including EMDA and VAIE.
